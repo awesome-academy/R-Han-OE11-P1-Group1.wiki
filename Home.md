@@ -36,3 +36,4 @@ https://docs.google.com/document/d/1RgP7IfqzszmgUrlmWuZNJDQVTshsmAk5__NXEbgm1Os/
 ## Database link:
 
 ## Redmine link:
+https://edu-redmine.framgia.vn/projects/i-music
