@@ -5,6 +5,7 @@
 
 ## Requirement link:
 https://docs.google.com/document/d/1RgP7IfqzszmgUrlmWuZNJDQVTshsmAk5__NXEbgm1Os/edit
+
 **[User]**
 - can signup
 - can search music by artist, album, category
